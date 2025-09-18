@@ -41,6 +41,11 @@ app.get("/api/data", (req, res) => {
   res.json({ message: "Hello from the API!" });
 });
 
+// Simple API endpoint
+app.get("/", (req, res) => {
+  res.json({ message: "pari" });
+});
+
 // Example GET /getusers endpoint
 app.get("/getusers", (req, res) => {
   res.json([
